@@ -1,0 +1,96 @@
+<mvc:View
+    controllerName="com.triveni.mobile.responsive.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <Page
+        title="Northwind Products"
+        class="sapUiResponsiveContentPadding">
+
+        <content>
+
+            <IconTabBar
+                id="iconTabBar"
+                selectedKey="products"
+                expandable="false">
+
+                <items>
+
+                    <!-- ================= PRODUCTS TAB ================= -->
+                    <IconTabFilter
+                        key="products"
+                        text="Products"
+                        icon="sap-icon://product">
+
+                        <List
+                            items="{/Products}"
+                            mode="SingleSelectMaster"
+                            growing="true"
+                            growingScrollToLoad="true"
+                            itemPress="onProductSelect">
+
+                            <ObjectListItem
+                                title="{ProductName}"
+                                number="{UnitPrice}"
+                                numberUnit="USD"
+                                type="Active">
+
+                                <!-- Quantity -->
+                                <attributes>
+                                    <ObjectAttribute
+                                        text="Quantity: {QuantityPerUnit}" />
+                                </attributes>
+
+                                <!-- Stock -->
+                                <firstStatus>
+                                    <ObjectStatus
+                                        text="In Stock: {UnitsInStock}"
+                                        state="{= ${UnitsInStock} &gt; 0 ? 'Success' : 'Error' }" />
+                                </firstStatus>
+
+                            </ObjectListItem>
+
+                        </List>
+
+                    </IconTabFilter>
+
+                    <!-- ================= DETAILS TAB ================= -->
+                    <IconTabFilter
+                        key="details"
+                        text="Details"
+                        icon="sap-icon://detail-view">
+
+                        <VBox class="sapUiSmallMargin">
+
+                            <ObjectHeader
+                                title="{selected>/ProductName}"
+                                number="{selected>/UnitPrice}"
+                                numberUnit="USD">
+
+                                <attributes>
+                                    <ObjectAttribute
+                                        title="Quantity Per Unit"
+                                        text="{selected>/QuantityPerUnit}" />
+                                </attributes>
+
+                                <statuses>
+                                    <ObjectStatus
+                                        text="In Stock: {selected>/UnitsInStock}"
+                                        state="{= ${selected>/UnitsInStock} &gt; 0 ? 'Success' : 'Error' }" />
+                                </statuses>
+
+                            </ObjectHeader>
+
+                        </VBox>
+
+                    </IconTabFilter>
+
+                </items>
+
+            </IconTabBar>
+
+        </content>
+
+    </Page>
+
+</mvc:View>

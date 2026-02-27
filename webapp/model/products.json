@@ -1,0 +1,11 @@
+{
+  "Products": [
+    { "ProductID": 1, "ProductName": "Chai", "QuantityPerUnit": "10 boxes x 20 bags", "UnitPrice": 18, "UnitsInStock": 39 },
+    { "ProductID": 2, "ProductName": "Chang", "QuantityPerUnit": "24 - 12 oz bottles", "UnitPrice": 19, "UnitsInStock": 17 },
+    { "ProductID": 3, "ProductName": "Aniseed Syrup", "QuantityPerUnit": "12 - 550 ml bottles", "UnitPrice": 10, "UnitsInStock": 13 },
+    { "ProductID": 4, "ProductName": "Chef Anton’s Cajun Seasoning", "QuantityPerUnit": "48 - 6 oz jars", "UnitPrice": 22, "UnitsInStock": 53 },
+    { "ProductID": 5, "ProductName": "Chef Anton’s Gumbo Mix", "QuantityPerUnit": "36 boxes", "UnitPrice": 21.35, "UnitsInStock": 0 },
+    { "ProductID": 6, "ProductName": "Grandma’s Boysenberry Spread", "QuantityPerUnit": "12 - 8 oz jars", "UnitPrice": 25, "UnitsInStock": 120 },
+    { "ProductID": 7, "ProductName": "Uncle Bob’s Organic Dried Pears", "QuantityPerUnit": "12 - 1 lb pkgs", "UnitPrice": 30, "UnitsInStock": 15 }
+  ]
+}
